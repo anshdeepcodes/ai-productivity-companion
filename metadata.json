@@ -1,0 +1,6 @@
+{
+  "name": "AI Productivity Companion",
+  "description": "An AI-powered productivity workspace featuring intelligent task breakdown, automated daily plans, dynamic priority triage, and a high-impact Deadline Rescue Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
